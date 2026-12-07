@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Large / downloadable dependencies
+jars/*.jar
+
+# Generated data and Iceberg table storage
+data/
+iceberg-warehouse/
+
+# Spark / editor noise
+spark-warehouse/
+metastore_db/
+derby.log
+.vscode/
+.idea/
